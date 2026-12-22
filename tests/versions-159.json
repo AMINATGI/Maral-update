@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-12-22",
+  "test_only": true,
+  "apps": {
+    "acc": {
+      "name": "حسابداری — آزمایشی؛ نصب نشود",
+      "latest": "1.59",
+      "type": "html",
+      "download_url": "https://aminatgi.github.io/Maral-update/files/hesabdari-v1.59-TEST-DO-NOT-INSTALL.html",
+      "changelog": [
+        "فقط آزمایش اعلان از نسخه ۱۵۸ به ۱۵۹. این فایل نرم‌افزار حسابداری نیست."
+      ],
+      "guide": "این فایل فقط برای آزمایش دریافت و اعتبارسنجی است. آن را در میز کار یا سرور نصب نکنید.",
+      "sha256": "48eb9277f86c186a6c4e0a2fa11e2b9a5657cf059d265afe101f6b0dd8af1b80",
+      "size_bytes": 4588
+    }
+  }
+}
